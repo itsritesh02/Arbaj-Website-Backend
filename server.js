@@ -16,6 +16,7 @@ app.use(
       "http://localhost:5173",
       "https://arbaj-website-frontend.vercel.app",
       "https://arbaj-website-frontend-git-main-itsritesh02-9921s-projects.vercel.app",
+      "https://arbaj-website-frontend-kappa.vercel.app",
     ],
     methods: ["GET", "POST", "OPTIONS"],
   }),
